@@ -56,7 +56,7 @@
     </div>
     <hr class="mt-2">
     <div class="p-2 mt-3 flex items-center hover:bg-cyan-700 rounded-lg px-4 duration-300 cursor-pointer">
-        <form method="POST" action="#">
+        <form method="POST" action="{{ route('annpundung.logout') }}">
             @csrf
             <i class="ti ti-logout text-lg text-white"></i>
             <button type="submit" name="logout" class="ext-md ml-4 text-white">Logout</button>

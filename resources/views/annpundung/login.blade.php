@@ -23,8 +23,11 @@
                     <div class="flex text-white text-3xl font-bold">ANNPUNDUNG</div>
                 </div>
 
-                <form class="space-y-6" method="POST" action="#">
+                <form class="space-y-6" method="POST" action="{{ route('annpundung.login.post') }}">
                     @csrf
+                    @if($errors->any())
+                        <div class="text-red-500 mb-2">{{ $errors->first() }}</div>
+                    @endif
                     <div>
                         <label class="flex text-white mb-2">Email</label>
                         <input type="email" name="email" required

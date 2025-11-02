@@ -17,8 +17,11 @@
           <div class="flex text-white text-3xl font-bold">JAGAPONTIANAK</div>
         </div>
 
-        <form method="POST" action="#" class="space-y-6">
-        @csrf
+    <form method="POST" action="{{ route('annpundung.register.post') }}" class="space-y-6">
+    @csrf
+    @if($errors->any())
+      <div class="text-red-500 mb-2">{{ $errors->first() }}</div>
+    @endif
           <div>
             <label class="flex text-white mb-2">Email</label>
             <input type="email" name="email" required class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/60 focus:outline-none focus:border-white">
